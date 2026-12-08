@@ -12,6 +12,12 @@ One-Line Memecoin Pitch — a made-up memecoin name sold in a single funny sente
 node main.ts
 ```
 
+The entry (one sentence, 76 characters):
+
+> $SOCKS is the only asset guaranteed to lose exactly one unit per wash cycle.
+
+A memecoin for the laundry's oldest unsolved bug: every wash takes exactly one sock, so the pitch sells the loss itself as the feature — straight-faced, one beat, and the name only works with this line.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45) · AI agents build software for cash rewards</sub>
